@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Raksha Bandhan ❤️</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="petals"><span>🌸</span><span>✨</span><span>🌺</span><span>🪷</span><span>✨</span><span>🌸</span><span>💮</span><span>✨</span></div>
+
+<main class="hero">
+  <div class="rakhi">🪢</div>
+  <p class="eyebrow">A little surprise, made with love</p>
+  <h1>Happy Raksha Bandhan</h1>
+  <p class="subtitle">To my amazing sisters — thank you for making life crazier, happier and full of memories. ❤️</p>
+  <button class="surprise-btn" onclick="openMemories()">🎁 Open Your Surprise</button>
+  <p class="hint">Tap it… I have something to show you 👀</p>
+</main>
+
+<div class="modal" id="memoryModal">
+  <div class="modal-card">
+    <button class="close" onclick="closeMemories()">×</button>
+    <div class="progress" id="progress">Memory 1 of 4</div>
+    <img id="memoryImage" src="images/memory1.jpg" alt="Our memory">
+    <div class="message-box">
+      <div class="mini-rakhi">🪢</div>
+      <h2 id="memoryTitle"></h2>
+      <p id="memoryMessage"></p>
+    </div>
+    <div class="controls">
+      <button class="nav-btn" id="prevBtn" onclick="changeMemory(-1)">←</button>
+      <button class="next-btn" id="nextBtn" onclick="changeMemory(1)">Next Memory ✨</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal" id="finalModal">
+  <div class="modal-card final-card">
+    <button class="close" onclick="closeFinal()">×</button>
+    <div class="big-heart">❤️</div>
+    <h2>To My Beautiful Sisters</h2>
+    <p>Thank you for all the laughter, fights, secrets, random pictures and beautiful memories we've made together.</p>
+    <p class="highlight">Miss you all… <b>jaldi aao 😂❤️</b></p>
+    <p>No matter where life takes us, this bond will always be special. 🫶</p>
+    <div class="signature">Forever your annoying brother 😌</div>
+    <div class="waiting">📍 Waiting for you… <b>jaldi aao 😂</b></div>
+    <div class="confetti">🎉 🌸 🪢 ✨ 💖 ✨ 🪢 🌸 🎉</div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

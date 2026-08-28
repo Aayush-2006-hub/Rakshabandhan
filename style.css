@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Poppins:wght@400;500;600;700&display=swap');
+*{box-sizing:border-box;margin:0;padding:0}
+body{min-height:100vh;font-family:Poppins,sans-serif;color:#4b1934;overflow:hidden;background:radial-gradient(circle at 20% 20%,#fff8f2,transparent 30%),radial-gradient(circle at 80% 80%,#ffdce7,transparent 32%),linear-gradient(135deg,#fff0df,#ffe1e9 50%,#f4d4e7);display:flex;align-items:center;justify-content:center;padding:24px}
+body:before{content:"";position:fixed;inset:14px;border:1px solid #8b285230;border-radius:28px;pointer-events:none}
+.hero{text-align:center;max-width:760px;position:relative;z-index:2;animation:rise .9s ease both}
+.rakhi{font-size:72px;animation:float 3s ease-in-out infinite;filter:drop-shadow(0 10px 12px #7720462e)}
+.eyebrow{text-transform:uppercase;letter-spacing:4px;font-size:12px;font-weight:600;margin-top:10px;opacity:.7}
+h1{font-family:"DM Serif Display",serif;font-size:clamp(48px,9vw,86px);line-height:.98;margin:12px 0 20px}
+.subtitle{max-width:650px;margin:auto;font-size:16px;line-height:1.8;opacity:.82}
+.surprise-btn{margin-top:34px;border:0;padding:17px 30px;border-radius:999px;background:#8b2852;color:white;font-family:inherit;font-size:16px;font-weight:600;cursor:pointer;box-shadow:0 15px 30px #6a1c3f40;transition:.25s}
+.surprise-btn:hover{transform:translateY(-4px) scale(1.02)}
+.hint{margin-top:16px;font-size:12px;opacity:.58}
+.petals span{position:fixed;z-index:1;animation:fall linear infinite;opacity:.6;pointer-events:none}
+.petals span:nth-child(1){left:7%;animation-duration:9s}.petals span:nth-child(2){left:18%;animation-duration:12s}.petals span:nth-child(3){left:31%;animation-duration:10s}.petals span:nth-child(4){left:47%;animation-duration:14s}.petals span:nth-child(5){left:62%;animation-duration:11s}.petals span:nth-child(6){left:75%;animation-duration:13s}.petals span:nth-child(7){left:86%;animation-duration:10s}.petals span:nth-child(8){left:94%;animation-duration:15s}
+@keyframes fall{from{transform:translateY(-15vh) rotate(0)}to{transform:translateY(115vh) rotate(360deg)}}
+@keyframes float{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-10px) rotate(3deg)}}
+@keyframes rise{from{opacity:0;transform:translateY(25px)}to{opacity:1;transform:translateY(0)}}
+.modal{position:fixed;inset:0;background:#2f0d1faa;backdrop-filter:blur(8px);display:none;align-items:center;justify-content:center;padding:18px;z-index:10}
+.modal.show{display:flex;animation:fade .25s ease}
+.modal-card{width:min(650px,100%);max-height:94vh;overflow-y:auto;background:#fffaf7;border-radius:28px;padding:18px;position:relative;box-shadow:0 30px 80px #0000004d;animation:pop .35s ease}
+.close{position:absolute;top:12px;right:14px;width:38px;height:38px;border:0;border-radius:50%;background:#ffffffe8;color:#651d3d;font-size:28px;cursor:pointer;z-index:3;box-shadow:0 5px 15px #0002}
+.progress{text-align:center;font-size:12px;font-weight:600;letter-spacing:1px;opacity:.6;margin:5px 0 12px}
+#memoryImage{display:block;width:100%;max-height:55vh;object-fit:cover;border-radius:20px;box-shadow:0 12px 30px #460f2629}
+.message-box{text-align:center;padding:18px 12px 8px}.mini-rakhi{font-size:28px}.message-box h2,.final-card h2{font-family:"DM Serif Display",serif;font-size:30px;margin:5px 0 8px}.message-box p,.final-card p{line-height:1.7;font-size:14px;opacity:.78}
+.controls{display:flex;justify-content:center;gap:10px;margin-top:12px}.nav-btn,.next-btn{border:0;border-radius:999px;padding:12px 20px;font-family:inherit;font-weight:600;cursor:pointer}.nav-btn{background:#f1d8e2;color:#6e2043;width:48px}.next-btn{background:#8b2852;color:#fff}
+.final-card{text-align:center;padding:45px 28px 30px}.big-heart{font-size:65px;animation:heartbeat 1.2s infinite}.highlight{margin:18px auto;max-width:500px;font-weight:600;color:#8b2852}.signature{margin-top:22px;font-style:italic;font-weight:600}.waiting{margin-top:12px;font-size:14px;color:#8b2852;animation:float 2.5s ease-in-out infinite}.confetti{margin-top:25px;letter-spacing:5px}
+@keyframes fade{from{opacity:0}to{opacity:1}}@keyframes pop{from{transform:scale(.88) translateY(20px);opacity:0}to{transform:scale(1) translateY(0);opacity:1}}@keyframes heartbeat{0%,100%{transform:scale(1)}50%{transform:scale(1.13)}}
+@media(max-width:600px){body{padding:16px}body:before{inset:8px;border-radius:20px}.rakhi{font-size:58px}h1{font-size:52px}.subtitle{font-size:14px}.modal-card{border-radius:22px;padding:12px}#memoryImage{max-height:48vh}}
